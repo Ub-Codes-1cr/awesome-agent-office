@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://awesome-agent-office.pages.dev/sitemap.xml
