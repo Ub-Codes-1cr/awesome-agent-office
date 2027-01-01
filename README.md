@@ -43,3 +43,12 @@ Write a single paid-grade positioning line for `awesome-agent-office` that names
 24. **Distribution** - List `awesome-agent-office` on Product Hunt, GitHub Topics, Indie Hackers, AlternativeTo, and relevant niche directories; write one launch post tied to the Freebuff live URL and the mixed stack. **Specific angle:** README exists and can host the offer + install path.
 25. **30-day revenue test** - Run a 30-day experiment for `awesome-agent-office`: target 100 landing visits, 10 email signups, 3 paid checkouts; publish the numbers in `docs/revenue-log.md` and double down on the highest-converting channel. **Specific angle:** no GitHub Actions workflow detected yet.
 <!-- /UB-MONEY-PLAN-2027 -->
+
+<!-- UB-PHASE2-2027 -->
+## Shipped Monetization Layer (Phase 2)
+
+- Interactive 60-second Pro demo: [site/demo.html](site/demo.html)
+- Plan/config + entitlement engine: [monetization/config.json](monetization/config.json), [monetization/entitlements.mjs](monetization/entitlements.mjs)
+- 25 dedicated changes mapped to files: [docs/25-changes-implemented.md](docs/25-changes-implemented.md)
+- Launch checklist: [PRODUCT-ROADMAP.md](PRODUCT-ROADMAP.md)
+<!-- /UB-PHASE2-2027 -->
